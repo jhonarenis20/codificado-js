@@ -1,0 +1,50 @@
+/*
+ejercicio: primer html
+autor: jhon arenis
+fecha: 2 oct 2025
+*/
+
+body{
+  font-family:"tahoma";
+  color: #98f974;
+  padding:2rem;
+  margin:2rem;
+}
+
+a{
+ font-size:120%;
+ text-decoration-line:none;
+}
+
+img{
+   width:300px;
+   heigth:200px;
+   margin:2rem;
+}
+
+#principal{
+ width:300px;
+}
+
+.secundario{
+  display:block;
+  float:left;
+  width: 98px;
+  height: 98px;
+  border:1px solid #000000;
+  background-color: #090987;
+}
+
+.rectangulo {
+ display:block;
+ float:left;
+ width:298px;
+ height:98px;
+ border: 1px solid #000000;
+ background-color: #575ff7;
+}
+
+.titulo-5{
+  color:#ffffff;
+  text-align:center;
+}
