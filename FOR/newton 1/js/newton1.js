@@ -1,4 +1,4 @@
-/*
+ /*
 ejercicio: ley newton for
 autor: jhon arenis;
 fecha: 25 sept 2025
